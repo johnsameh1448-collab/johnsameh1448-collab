@@ -7,7 +7,7 @@
 
 <!-- Typing Animation -->
 <a href="https://github.com/johnsameh1448-collab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Apps+with+Python+%26+Flask;Designing+Relational+Schemas+%26+Raw+T-SQL+Analytics;Crafting+Clean+OOP+Architectures+%26+Responsive+UIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+(2024-2028);AI+%26+Data+Science+Trainee+%40+Instant+%7C+AI+%40+GCI;Building+Full-Stack+Web+Apps+with+Python+%26+SQL+Server;Designing+Clean+OOP+Systems+%26+Relational+Schemas" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,11 +21,29 @@
 
 ## 👋 About Me
 
-I'm **John Sameh**, a software developer focused on building **clean, data-driven full-stack applications** and **well-structured OOP systems**.
+I'm **John Sameh**, a **Software Engineering (SWE)** undergraduate (**2024–2028**, currently Level 3) and **AI & Data Science** trainee passionate about building **data-driven full-stack applications**, **clean OOP architectures**, and **intelligent systems**.
 
-- 🔭 Currently building **full-stack management platforms** with **Python (Flask)**, **Microsoft SQL Server**, and **Vanilla JavaScript**
-- 🗄️ Strong focus on **relational database design (ERD / T-SQL)**, raw parameterized queries, and analytical reporting
-- 🧩 Passionate about **Object-Oriented Design**, modular codebases, and turning complex workflows into intuitive interfaces
+- 🎓 **B.Sc. in Computer Science — Software Engineering Track** (Level 3)
+- 🤖 **AI & Data Science Diploma** at **Instant** *(In Progress)*
+- 🧠 **Artificial Intelligence Training** at **GCI** *(In Progress)*
+- 🛠️ Building full-stack systems with **Python (Flask)**, **Microsoft SQL Server (T-SQL)**, and **Vanilla JavaScript**
+
+---
+
+## 🎓 Education, Training & Coursework
+
+### 📚 Programs & Training
+| Program / Institution | Focus Area | Status |
+|---|---|---|
+| **University — Software Engineering (SWE)** | Core CS, Systems, Databases & Software Architecture | Level 3 (`2024–2028`) |
+| **Instant** | **AI & Data Science** Diploma | In Progress |
+| **GCI** | **Artificial Intelligence (AI)** Training | In Progress |
+
+### 🧩 University Coursework Highlights (SWE & Core CS)
+- **Software Engineering:** Requirement Analysis · Software Modelling · Software Design & Architecture · Software Process & Quality Management · Software Tools · Project Management
+- **Programming & Algorithms:** Structured Programming · Object-Oriented Programming (OOP) · Data Structures · Algorithms
+- **Systems & Networking:** Operating Systems · Computer Architecture · Logic Design · Computer Networks
+- **Databases & Math:** Database Systems · Database Management Engineering · Discrete Math · Probability & Statistics
 
 ---
 
