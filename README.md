@@ -7,7 +7,7 @@
 
 <!-- Typing Animation -->
 <a href="https://github.com/johnsameh1448-collab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineering+(SWE)+Student+%7C+Level+3+(2024-2028);AI+%26+Data+Science+Diploma+%40+Instant+%7C+AI+Trainee+%40+GCI;Building+Full-Stack+Apps+with+Python%2C+Flask+%26+SQL+Server;Turning+Complex+Data+%26+OOP+Designs+into+Clean+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineering+(SWE)+Student+%7C+Level+3+(2024-2028);AI+%26+Data+Science+Diploma+%40+Instant+%7C+AI+Trainee+%40+GCI;Building+Full-Stack+Apps+with+FastAPI%2C+Flask%2C+React+%26+Node.js;Designing+Clean+Architectures%2C+SQL+Databases+%26+OOP+Systems" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,11 +25,11 @@
 
 ### 💫 About Me
 
-- 🎓 **Education:** Level 3 **Software Engineering (SWE)** undergraduate (`2024–2028`), building a strong foundation in algorithms, system architecture, and software quality.
+- 🎓 **Education:** Level 3 **Software Engineering (SWE)** undergraduate (`2024–2028`), focused on algorithms, system architecture, and software quality.
 - 🤖 **AI & Data Science:** Currently completing the **AI & Data Science Diploma at Instant** alongside **Artificial Intelligence (AI) Training at GCI**.
-- 💻 **Full-Stack & Backend:** Developing modular **Python (Flask)** REST APIs paired with clean, responsive **Vanilla HTML/CSS/JS** single-page applications.
-- 🗄️ **Database Engineering:** Designing normalized **Microsoft SQL Server** schemas (ERD / DDL) and writing raw parameterized **T-SQL** analytical queries.
-- 🧩 **Engineering Mindset:** Applying **Object-Oriented Programming (OOP)** principles and structured software engineering practices to solve real-world operational problems.
+- 💻 **Full-Stack & Backend:** Building production-grade APIs and web apps using **Python (FastAPI / Flask)**, **Node.js (Express)**, **React + TypeScript**, and **Vanilla JS**.
+- 🗄️ **Database Engineering:** Designing normalized **PostgreSQL**, **Microsoft SQL Server (T-SQL)**, and **SQLite** schemas with clean transactional and analytical queries.
+- 🧩 **Engineering Mindset:** Applying **Clean Architecture**, **Design Patterns**, and **OOP** principles to solve real-world problems.
 
 ---
 
@@ -37,6 +37,19 @@
 
 <table width="100%">
   <tr>
+    <td width="50%" valign="top">
+      <h3>💳 <a href="https://github.com/Mahmoud-Hashim-pro/paylink">PayLink — Bill Payment &amp; Digital Wallet</a></h3>
+      <p><em>Team Project</em> · Full-stack utility bill-payment &amp; digital wallet platform built with Clean Architecture (Hexagonal Modular Monolith), Redis Streams event-driven workers, append-only PostgreSQL ledger, 45 OpenAPI endpoints, and a 289-test CI/CD suite.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+      <p>🔗 <a href="https://github.com/Mahmoud-Hashim-pro/paylink"><strong>View Repository</strong></a></p>
+    </td>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/johnsameh1448-collab/Renewable-Energy-Grid-Maintenance-Network">Renewable Energy Grid &amp; Maintenance Network</a></h3>
       <p>Full-stack energy grid operations &amp; maintenance platform featuring an 8-table Microsoft SQL Server schema, modular Flask API blueprints, a responsive SPA dashboard, and 6 live T-SQL analytical inquiries.</p>
@@ -47,6 +60,20 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       </p>
       <p>🔗 <a href="https://github.com/johnsameh1448-collab/Renewable-Energy-Grid-Maintenance-Network"><strong>View Repository</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 <a href="https://github.com/Mahmoud-Hashim-pro/Online-exam-platform">Online Exam &amp; Quiz Platform</a></h3>
+      <p><em>Team Project</em> · Full-stack web application for creating, managing, and taking online exams and quizzes with server-rendered templates, database persistence, and live Vercel deployment.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black" alt="EJS" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p>🔗 <a href="https://github.com/Mahmoud-Hashim-pro/Online-exam-platform"><strong>View Repository</strong></a> · 🌐 <a href="https://online-exam-platform-delta.vercel.app/"><strong>Live Demo</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🚨 <a href="https://github.com/johnsameh1448-collab/Emergency-Response-System">Emergency Response System</a></h3>
@@ -72,35 +99,48 @@
     <td width="24%"><strong>Languages</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
     </td>
   </tr>
   <tr>
-    <td><strong>Backend &amp; Data</strong></td>
+    <td><strong>Frameworks &amp; Web</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/pyodbc-3776AB?style=flat-square&logo=python&logoColor=white" alt="pyodbc" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases &amp; Caching</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
     </td>
   </tr>
   <tr>
     <td><strong>AI &amp; Engineering</strong></td>
     <td>
       <img src="https://img.shields.io/badge/AI_%26_Data_Science-0EA5E9?style=flat-square&logo=openai&logoColor=white" alt="AI & Data Science" />
-      <img src="https://img.shields.io/badge/OOP_Design-1E3A8A?style=flat-square" alt="OOP Design" />
-      <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-0F172A?style=flat-square" alt="DSA" />
-      <img src="https://img.shields.io/badge/Software_Architecture-1E40AF?style=flat-square" alt="Software Architecture" />
+      <img src="https://img.shields.io/badge/Clean_Architecture-1E3A8A?style=flat-square" alt="Clean Architecture" />
+      <img src="https://img.shields.io/badge/OOP_%26_Design_Patterns-0F172A?style=flat-square" alt="OOP & Design Patterns" />
+      <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1E40AF?style=flat-square" alt="DSA" />
     </td>
   </tr>
   <tr>
-    <td><strong>Tools &amp; Platforms</strong></td>
+    <td><strong>DevOps &amp; Tools</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
       <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
     </td>
