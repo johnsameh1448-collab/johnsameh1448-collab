@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=John%20Sameh&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20Database%20Systems%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="John Sameh Banner"/>
+<!-- Header Banner (Local SVG - Always Fast & Reliable) -->
+<img src="./banner.svg" width="100%" alt="John Sameh Banner"/>
+
+<br/>
 
 <!-- Typing Animation -->
 <a href="https://github.com/johnsameh1448-collab">
@@ -11,6 +13,7 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=johnsameh1448-collab&label=PROFILE%20VIEWS&color=0284c7&style=for-the-badge)
+![GitHub Followers](https://img.shields.io/github/followers/johnsameh1448-collab?label=FOLLOWERS&style=for-the-badge&color=0f172a&logo=github)
 
 </div>
 
@@ -50,17 +53,6 @@ I'm **John Sameh**, a software developer focused on building **clean, data-drive
 |---|---|---|
 | ⚡ [**Renewable Energy Grid & Maintenance Network**](https://github.com/johnsameh1448-collab/Renewable-Energy-Grid-Maintenance-Network) | Full-stack grid operations & maintenance system with 8-table SQL Server schema, modular Flask APIs, SPA dashboard, and 6 live T-SQL analytical inquiries. | `Python` `Flask` `SQL Server` `pyodbc` `JS` |
 | 🚨 [**Emergency Response System**](https://github.com/johnsameh1448-collab/Emergency-Response-System) | Object-Oriented emergency reporting & capability-aware unit dispatch system with both a Python CLI notebook and an interactive web simulator. | `Python OOP` `Jupyter` `HTML5` `CSS3` `JS` |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=johnsameh1448-collab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johnsameh1448-collab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
-
-</div>
 
 ---
 
