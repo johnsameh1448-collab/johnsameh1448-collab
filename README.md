@@ -12,9 +12,10 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=johnsameh1448-collab&label=PROFILE%20VIEWS&color=0284c7&style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/john-sameh-286985363/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnsameh.dev@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-johnsameh1448--collab-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/johnsameh1448-collab)
-![GitHub Followers](https://img.shields.io/github/followers/johnsameh1448-collab?label=FOLLOWERS&style=for-the-badge&color=0f172a&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=johnsameh1448-collab&label=PROFILE%20VIEWS&color=0284c7&style=for-the-badge)
 
 <p><em>"Designing reliable software architectures, relational databases, and intelligent systems."</em></p>
 
@@ -133,6 +134,12 @@
 
 <div align="center">
   <p>Open to collaborating on <strong>Software Engineering</strong>, <strong>Full-Stack</strong>, and <strong>AI &amp; Data Science</strong> projects!</p>
+  <a href="https://www.linkedin.com/in/john-sameh-286985363/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Connect" />
+  </a>
+  <a href="mailto:johnsameh.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-johnsameh.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email John Sameh" />
+  </a>
   <a href="https://github.com/johnsameh1448-collab?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_My_Repositories-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
   </a>
