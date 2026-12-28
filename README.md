@@ -129,21 +129,6 @@
 
 ---
 
-### 📊 GitHub Analytics & Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=johnsameh1448-collab&show_icons=true&theme=tokyonight&hide_border=false&count_private=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" width="48%" alt="GitHub Stats" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=johnsameh1448-collab&theme=tokyonight&hide_border=false&layout=compact&langs_count=6&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" width="48%" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=johnsameh1448-collab&theme=tokyonight&hide_border=false&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" width="97%" alt="GitHub Streak" />
-
-</div>
-
----
-
 ### 📬 Let's Connect!
 
 <div align="center">
