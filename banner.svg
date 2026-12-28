@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0f172a"/>
@@ -9,11 +9,29 @@
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="900" height="200" rx="14" fill="url(#bg)"/>
-  <rect width="900" height="200" rx="14" fill="url(#grid)"/>
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="220" rx="14" fill="url(#grid)"/>
   <circle cx="810" cy="45" r="90" fill="rgba(56,189,248,0.12)"/>
-  <circle cx="95" cy="170" r="70" fill="rgba(14,165,233,0.10)"/>
-  <text x="450" y="92" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff" letter-spacing="1">John Sameh</text>
-  <text x="450" y="132" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#bae6fd" letter-spacing="0.5">Full-Stack &amp; Database Systems Developer</text>
-  <rect x="330" y="150" width="240" height="3" rx="1.5" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="95" cy="185" r="70" fill="rgba(14,165,233,0.10)"/>
+
+  <!-- Name -->
+  <text x="450" y="84" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff" letter-spacing="1">John Sameh</text>
+
+  <!-- Accent divider -->
+  <rect x="340" y="102" width="220" height="3" rx="1.5" fill="#38bdf8" opacity="0.9"/>
+
+  <!-- Specialization Pills -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e0f2fe">
+    <rect x="115" y="124" width="220" height="34" rx="17" fill="rgba(15,23,42,0.55)" stroke="rgba(56,189,248,0.55)" stroke-width="1.2"/>
+    <text x="225" y="146" text-anchor="middle">Software Engineering (SWE)</text>
+
+    <rect x="350" y="124" width="185" height="34" rx="17" fill="rgba(15,23,42,0.55)" stroke="rgba(56,189,248,0.55)" stroke-width="1.2"/>
+    <text x="442.5" y="146" text-anchor="middle">AI &amp; Data Science</text>
+
+    <rect x="550" y="124" width="235" height="34" rx="17" fill="rgba(15,23,42,0.55)" stroke="rgba(56,189,248,0.55)" stroke-width="1.2"/>
+    <text x="667.5" y="146" text-anchor="middle">Full-Stack &amp; SQL Server</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="450" y="190" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#bae6fd" opacity="0.9">Python  •  Flask  •  T-SQL  •  OOP  •  Machine Learning</text>
 </svg>
