@@ -127,12 +127,26 @@
     </td>
   </tr>
   <tr>
-    <td><strong>AI &amp; Engineering</strong></td>
+    <td><strong>AI, ML &amp; Data Science</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/AI_%26_Data_Science-0EA5E9?style=flat-square&logo=openai&logoColor=white" alt="AI & Data Science" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Software Engineering</strong></td>
+    <td>
       <img src="https://img.shields.io/badge/Clean_Architecture-1E3A8A?style=flat-square" alt="Clean Architecture" />
       <img src="https://img.shields.io/badge/OOP_%26_Design_Patterns-0F172A?style=flat-square" alt="OOP & Design Patterns" />
       <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1E40AF?style=flat-square" alt="DSA" />
+      <img src="https://img.shields.io/badge/ETL_%26_Data_Pipelines-0284C7?style=flat-square" alt="ETL & Data Pipelines" />
     </td>
   </tr>
   <tr>
@@ -156,6 +170,19 @@
 | **University (2024–2028)** | **Software Engineering (SWE)** — Core CS, Systems, Databases & Architecture | Level 3 |
 | **Instant** | **AI & Data Science Diploma** | In Progress |
 | **GCI** | **Artificial Intelligence (AI) Training** | In Progress |
+
+<details>
+<summary><strong>🤖 View Instant AI &amp; Data Science Diploma Curriculum (6 Tracks — In Progress)</strong></summary>
+<br/>
+
+- **Track 1 — Python for AI:** Python Foundations · Data Structures & Graphs · OOP & System Design
+- **Track 2 — Mathematics & Data:** Data Pipelines · Web Scraping & Feature Extraction · Statistics & Probability
+- **Track 3 — Data in Depth:** NumPy · Pandas · Data Visualization (Matplotlib, Seaborn, Plotly, Sweetviz) · SQL & Query Optimization · Data Engineering (ETL/ELT & Data Warehousing)
+- **Track 4 — Data Tools:** Excel (Power Query) · Power BI Dashboards & Data Storytelling
+- **Track 5 — Machine Learning & MLOps:** Linear Algebra (PCA, Eigenvalues) · Calculus & Optimizers · Regression & Classification (SVM, KNN, Random Forest, XGBoost) · Clustering (K-Means, DBSCAN) · Model Ensembling · MLflow, PyCaret & Model APIs
+- **Track 6 — Deep Learning, CV & LLMs:** ANN, CNN, RNN, GRU & LSTM · Computer Vision (OpenCV, MediaPipe, YOLO, ResNet, U-Net) · NLP · LLMs (LangChain, Hugging Face, Streamlit & Gradio)
+
+</details>
 
 <details>
 <summary><strong>📚 View University Coursework (SWE &amp; Core CS — Levels 1 to 3)</strong></summary>
