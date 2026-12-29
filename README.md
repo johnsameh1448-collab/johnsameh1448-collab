@@ -7,7 +7,7 @@
 
 <!-- Typing Animation -->
 <a href="https://github.com/johnsameh1448-collab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineering+(SWE)+Student+%7C+Level+3+(2024-2028);AI+%26+Data+Science+Diploma+%40+Instant+%7C+AI+Trainee+%40+GCI;Building+Full-Stack+Apps+with+FastAPI%2C+Flask%2C+React+%26+Node.js;Designing+Clean+Architectures%2C+SQL+Databases+%26+OOP+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Software+Engineering+(SWE)+Student+%7C+Level+3+(2024-2028);AI+%26+Data+Science+Diploma+%40+Instant+%7C+AI+Trainee+%40+GCI;Building+Full-Stack+Apps+(FastAPI%2C+Flask%2C+React%2C+Node.js);Designing+Clean+Architectures%2C+SQL+Databases+%26+OOP" alt="Typing SVG" />
 </a>
 
 <br/>
